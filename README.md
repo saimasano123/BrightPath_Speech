@@ -102,8 +102,8 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 
 ### 💬 Contact
 
-**Maintainer:** Saima Sano  
-📧 Email: [your-email@example.com](mailto:your-email@example.com)  
+**Maintainer:** Saima Sano, Keichara Fleeksjones 
+📧 Email: [saimasano@hotmail.com], [] 
 🔗 GitHub: [@saimasano123](https://github.com/saimasano123)
 
 ---
