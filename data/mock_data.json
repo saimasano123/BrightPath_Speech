@@ -1,0 +1,1555 @@
+{
+  "students": [
+    {
+      "first_name": "Liam",
+      "last_name": "Johnson",
+      "date_of_birth": "2014-01-14",
+      "grade_level": "5",
+      "student_id": "ST68357"
+    },
+    {
+      "first_name": "Ava",
+      "last_name": "Miller",
+      "date_of_birth": "2016-08-18",
+      "grade_level": "1",
+      "student_id": "ST59239"
+    },
+    {
+      "first_name": "Isabella",
+      "last_name": "Miller",
+      "date_of_birth": "2013-03-05",
+      "grade_level": "4",
+      "student_id": "ST61642"
+    },
+    {
+      "first_name": "Noah",
+      "last_name": "Smith",
+      "date_of_birth": "2013-03-09",
+      "grade_level": "3",
+      "student_id": "ST62507"
+    },
+    {
+      "first_name": "James",
+      "last_name": "Jones",
+      "date_of_birth": "2013-06-12",
+      "grade_level": "K",
+      "student_id": "ST70453"
+    }
+  ],
+  "goals": [
+    {
+      "goal_type": "language",
+      "description": "Student will correctly use prepositions in structured activities",
+      "target_criteria": "with 83% accuracy across 5 sessions",
+      "start_date": "2025-10-24",
+      "student_id": "ST68357"
+    },
+    {
+      "goal_type": "fluency",
+      "description": "Student will use easy onset technique during conversational speech",
+      "target_criteria": "with 84% accuracy over 4 consecutive sessions",
+      "start_date": "2025-10-17",
+      "student_id": "ST68357"
+    },
+    {
+      "goal_type": "language",
+      "description": "Student will correctly use prepositions in structured activities",
+      "target_criteria": "with 89% accuracy across 3 sessions",
+      "start_date": "2025-09-28",
+      "student_id": "ST59239"
+    },
+    {
+      "goal_type": "fluency",
+      "description": "Student will use cancellation technique during conversational speech",
+      "target_criteria": "with 86% accuracy over 4 consecutive sessions",
+      "start_date": "2025-09-15",
+      "student_id": "ST59239"
+    },
+    {
+      "goal_type": "language",
+      "description": "Student will correctly use vocabulary expansion in structured activities",
+      "target_criteria": "with 88% accuracy across 5 sessions",
+      "start_date": "2025-10-11",
+      "student_id": "ST61642"
+    },
+    {
+      "goal_type": "fluency",
+      "description": "Student will use pullout technique during conversational speech",
+      "target_criteria": "with 82% accuracy over 5 consecutive sessions",
+      "start_date": "2025-08-20",
+      "student_id": "ST61642"
+    },
+    {
+      "goal_type": "language",
+      "description": "Student will correctly use present tense verbs in structured activities",
+      "target_criteria": "with 86% accuracy across 4 sessions",
+      "start_date": "2025-10-17",
+      "student_id": "ST62507"
+    },
+    {
+      "goal_type": "articulation",
+      "description": "Student will produce the r sound in final position of words",
+      "target_criteria": "with 89% accuracy in 5 consecutive sessions",
+      "start_date": "2025-08-11",
+      "student_id": "ST62507"
+    },
+    {
+      "goal_type": "fluency",
+      "description": "Student will use pullout technique during conversational speech",
+      "target_criteria": "with 80% accuracy over 5 consecutive sessions",
+      "start_date": "2025-10-27",
+      "student_id": "ST62507"
+    },
+    {
+      "goal_type": "language",
+      "description": "Student will correctly use pronouns in structured activities",
+      "target_criteria": "with 90% accuracy across 5 sessions",
+      "start_date": "2025-10-13",
+      "student_id": "ST70453"
+    },
+    {
+      "goal_type": "articulation",
+      "description": "Student will produce the l sound in medial position of words",
+      "target_criteria": "with 84% accuracy in 5 consecutive sessions",
+      "start_date": "2025-09-13",
+      "student_id": "ST70453"
+    }
+  ],
+  "sessions": [
+    {
+      "duration_minutes": 23,
+      "words_attempted": 34,
+      "words_correct": 26,
+      "accuracy_percentage": 77.0904146480695,
+      "notes": "Student showed good understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST68357",
+      "goal_id": 1,
+      "session_date": "2025-08-11T13:38:04.352613"
+    },
+    {
+      "duration_minutes": 27,
+      "words_attempted": 46,
+      "words_correct": 31,
+      "accuracy_percentage": 68.04083533238551,
+      "notes": "Student showed fair understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST68357",
+      "goal_id": 1,
+      "session_date": "2025-08-18T13:38:04.352626"
+    },
+    {
+      "duration_minutes": 24,
+      "words_attempted": 49,
+      "words_correct": 34,
+      "accuracy_percentage": 70.67533875433547,
+      "notes": "Student showed good understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST68357",
+      "goal_id": 1,
+      "session_date": "2025-08-25T13:38:04.352632"
+    },
+    {
+      "duration_minutes": 27,
+      "words_attempted": 41,
+      "words_correct": 35,
+      "accuracy_percentage": 87.50085398612593,
+      "notes": "Student showed good understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST68357",
+      "goal_id": 1,
+      "session_date": "2025-09-01T13:38:04.352636"
+    },
+    {
+      "duration_minutes": 21,
+      "words_attempted": 37,
+      "words_correct": 26,
+      "accuracy_percentage": 71.61233207977104,
+      "notes": "Student showed good understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST68357",
+      "goal_id": 1,
+      "session_date": "2025-09-08T13:38:04.352639"
+    },
+    {
+      "duration_minutes": 26,
+      "words_attempted": 34,
+      "words_correct": 23,
+      "accuracy_percentage": 68.11922656695639,
+      "notes": "Student showed fair understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST68357",
+      "goal_id": 1,
+      "session_date": "2025-09-15T13:38:04.352644"
+    },
+    {
+      "duration_minutes": 24,
+      "words_attempted": 34,
+      "words_correct": 23,
+      "accuracy_percentage": 69.1794523953231,
+      "notes": "Student showed fair understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST68357",
+      "goal_id": 1,
+      "session_date": "2025-09-22T13:38:04.352647"
+    },
+    {
+      "duration_minutes": 25,
+      "words_attempted": 49,
+      "words_correct": 32,
+      "accuracy_percentage": 66.24775419384126,
+      "notes": "Student showed fair understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST68357",
+      "goal_id": 1,
+      "session_date": "2025-09-29T13:38:04.352650"
+    },
+    {
+      "duration_minutes": 25,
+      "words_attempted": 47,
+      "words_correct": 31,
+      "accuracy_percentage": 67.72506642000333,
+      "notes": "Student showed fair understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST68357",
+      "goal_id": 1,
+      "session_date": "2025-10-06T13:38:04.352654"
+    },
+    {
+      "duration_minutes": 20,
+      "words_attempted": 31,
+      "words_correct": 27,
+      "accuracy_percentage": 88.85653392524141,
+      "notes": "Student showed good understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST68357",
+      "goal_id": 1,
+      "session_date": "2025-10-13T13:38:04.352658"
+    },
+    {
+      "duration_minutes": 26,
+      "words_attempted": 47,
+      "words_correct": 30,
+      "accuracy_percentage": 64.3677314377781,
+      "notes": "Student showed fair understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST68357",
+      "goal_id": 1,
+      "session_date": "2025-10-20T13:38:04.352661"
+    },
+    {
+      "duration_minutes": 25,
+      "words_attempted": 47,
+      "words_correct": 29,
+      "accuracy_percentage": 63.38602629153478,
+      "notes": "Student showed fair understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST68357",
+      "goal_id": 1,
+      "session_date": "2025-10-27T13:38:04.352665"
+    },
+    {
+      "duration_minutes": 22,
+      "words_attempted": 36,
+      "words_correct": 24,
+      "accuracy_percentage": 67.39747075130806,
+      "notes": "Student showed fair use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST68357",
+      "goal_id": 2,
+      "session_date": "2025-09-01T13:38:04.352713"
+    },
+    {
+      "duration_minutes": 25,
+      "words_attempted": 44,
+      "words_correct": 30,
+      "accuracy_percentage": 68.27488152558543,
+      "notes": "Student showed fair use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST68357",
+      "goal_id": 2,
+      "session_date": "2025-09-08T13:38:04.352716"
+    },
+    {
+      "duration_minutes": 26,
+      "words_attempted": 36,
+      "words_correct": 24,
+      "accuracy_percentage": 67.2404451729185,
+      "notes": "Student showed fair use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST68357",
+      "goal_id": 2,
+      "session_date": "2025-09-15T13:38:04.352720"
+    },
+    {
+      "duration_minutes": 28,
+      "words_attempted": 33,
+      "words_correct": 19,
+      "accuracy_percentage": 60.59093984010371,
+      "notes": "Student showed fair use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST68357",
+      "goal_id": 2,
+      "session_date": "2025-09-22T13:38:04.352723"
+    },
+    {
+      "duration_minutes": 20,
+      "words_attempted": 39,
+      "words_correct": 28,
+      "accuracy_percentage": 72.35658469254508,
+      "notes": "Student showed good use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST68357",
+      "goal_id": 2,
+      "session_date": "2025-09-29T13:38:04.352726"
+    },
+    {
+      "duration_minutes": 26,
+      "words_attempted": 35,
+      "words_correct": 24,
+      "accuracy_percentage": 69.03113951269235,
+      "notes": "Student showed fair use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST68357",
+      "goal_id": 2,
+      "session_date": "2025-10-06T13:38:04.352730"
+    },
+    {
+      "duration_minutes": 25,
+      "words_attempted": 30,
+      "words_correct": 22,
+      "accuracy_percentage": 74.09486323477553,
+      "notes": "Student showed good use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST68357",
+      "goal_id": 2,
+      "session_date": "2025-10-13T13:38:04.352736"
+    },
+    {
+      "duration_minutes": 25,
+      "words_attempted": 43,
+      "words_correct": 27,
+      "accuracy_percentage": 63.17439119456497,
+      "notes": "Student showed fair use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST68357",
+      "goal_id": 2,
+      "session_date": "2025-10-20T13:38:04.352739"
+    },
+    {
+      "duration_minutes": 22,
+      "words_attempted": 36,
+      "words_correct": 24,
+      "accuracy_percentage": 67.0377199291361,
+      "notes": "Student showed fair use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST68357",
+      "goal_id": 2,
+      "session_date": "2025-10-27T13:38:04.352742"
+    },
+    {
+      "duration_minutes": 26,
+      "words_attempted": 44,
+      "words_correct": 28,
+      "accuracy_percentage": 65.81139887483151,
+      "notes": "Student showed fair understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST59239",
+      "goal_id": 3,
+      "session_date": "2025-08-18T13:38:04.352770"
+    },
+    {
+      "duration_minutes": 21,
+      "words_attempted": 36,
+      "words_correct": 23,
+      "accuracy_percentage": 66.22195402588693,
+      "notes": "Student showed fair understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST59239",
+      "goal_id": 3,
+      "session_date": "2025-08-25T13:38:04.352774"
+    },
+    {
+      "duration_minutes": 26,
+      "words_attempted": 30,
+      "words_correct": 18,
+      "accuracy_percentage": 61.08452526266658,
+      "notes": "Student showed fair understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST59239",
+      "goal_id": 3,
+      "session_date": "2025-09-01T13:38:04.352777"
+    },
+    {
+      "duration_minutes": 30,
+      "words_attempted": 39,
+      "words_correct": 28,
+      "accuracy_percentage": 72.10622711425694,
+      "notes": "Student showed good understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST59239",
+      "goal_id": 3,
+      "session_date": "2025-09-08T13:38:04.352780"
+    },
+    {
+      "duration_minutes": 21,
+      "words_attempted": 40,
+      "words_correct": 28,
+      "accuracy_percentage": 70.19467658587791,
+      "notes": "Student showed good understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST59239",
+      "goal_id": 3,
+      "session_date": "2025-09-15T13:38:04.352783"
+    },
+    {
+      "duration_minutes": 28,
+      "words_attempted": 45,
+      "words_correct": 30,
+      "accuracy_percentage": 66.97885250057668,
+      "notes": "Student showed fair understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST59239",
+      "goal_id": 3,
+      "session_date": "2025-09-22T13:38:04.352787"
+    },
+    {
+      "duration_minutes": 21,
+      "words_attempted": 34,
+      "words_correct": 26,
+      "accuracy_percentage": 77.87578932406029,
+      "notes": "Student showed good understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST59239",
+      "goal_id": 3,
+      "session_date": "2025-09-29T13:38:04.352791"
+    },
+    {
+      "duration_minutes": 23,
+      "words_attempted": 45,
+      "words_correct": 37,
+      "accuracy_percentage": 82.8511311398627,
+      "notes": "Student showed good understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST59239",
+      "goal_id": 3,
+      "session_date": "2025-10-06T13:38:04.352795"
+    },
+    {
+      "duration_minutes": 23,
+      "words_attempted": 48,
+      "words_correct": 41,
+      "accuracy_percentage": 86.97174637670753,
+      "notes": "Student showed good understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST59239",
+      "goal_id": 3,
+      "session_date": "2025-10-13T13:38:04.352798"
+    },
+    {
+      "duration_minutes": 28,
+      "words_attempted": 41,
+      "words_correct": 32,
+      "accuracy_percentage": 79.85443712909593,
+      "notes": "Student showed good understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST59239",
+      "goal_id": 3,
+      "session_date": "2025-10-20T13:38:04.352801"
+    },
+    {
+      "duration_minutes": 23,
+      "words_attempted": 47,
+      "words_correct": 29,
+      "accuracy_percentage": 63.5764480967355,
+      "notes": "Student showed fair understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST59239",
+      "goal_id": 3,
+      "session_date": "2025-10-27T13:38:04.352804"
+    },
+    {
+      "duration_minutes": 29,
+      "words_attempted": 35,
+      "words_correct": 30,
+      "accuracy_percentage": 87.61799419332718,
+      "notes": "Student showed good use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST59239",
+      "goal_id": 4,
+      "session_date": "2025-08-18T13:38:04.352827"
+    },
+    {
+      "duration_minutes": 30,
+      "words_attempted": 35,
+      "words_correct": 26,
+      "accuracy_percentage": 76.50010972681675,
+      "notes": "Student showed good use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST59239",
+      "goal_id": 4,
+      "session_date": "2025-08-25T13:38:04.352830"
+    },
+    {
+      "duration_minutes": 23,
+      "words_attempted": 50,
+      "words_correct": 40,
+      "accuracy_percentage": 80.27843959113554,
+      "notes": "Student showed good use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST59239",
+      "goal_id": 4,
+      "session_date": "2025-09-01T13:38:04.352833"
+    },
+    {
+      "duration_minutes": 22,
+      "words_attempted": 33,
+      "words_correct": 24,
+      "accuracy_percentage": 74.19241218450453,
+      "notes": "Student showed good use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST59239",
+      "goal_id": 4,
+      "session_date": "2025-09-08T13:38:04.352838"
+    },
+    {
+      "duration_minutes": 30,
+      "words_attempted": 38,
+      "words_correct": 22,
+      "accuracy_percentage": 60.42497481031385,
+      "notes": "Student showed fair use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST59239",
+      "goal_id": 4,
+      "session_date": "2025-09-15T13:38:04.352841"
+    },
+    {
+      "duration_minutes": 27,
+      "words_attempted": 31,
+      "words_correct": 21,
+      "accuracy_percentage": 68.25130649386352,
+      "notes": "Student showed fair use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST59239",
+      "goal_id": 4,
+      "session_date": "2025-09-22T13:38:04.352845"
+    },
+    {
+      "duration_minutes": 30,
+      "words_attempted": 38,
+      "words_correct": 26,
+      "accuracy_percentage": 70.26204124799645,
+      "notes": "Student showed good use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST59239",
+      "goal_id": 4,
+      "session_date": "2025-09-29T13:38:04.352848"
+    },
+    {
+      "duration_minutes": 29,
+      "words_attempted": 41,
+      "words_correct": 30,
+      "accuracy_percentage": 74.56457028819744,
+      "notes": "Student showed good use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST59239",
+      "goal_id": 4,
+      "session_date": "2025-10-06T13:38:04.352851"
+    },
+    {
+      "duration_minutes": 21,
+      "words_attempted": 35,
+      "words_correct": 27,
+      "accuracy_percentage": 79.74099710048812,
+      "notes": "Student showed good use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST59239",
+      "goal_id": 4,
+      "session_date": "2025-10-13T13:38:04.352854"
+    },
+    {
+      "duration_minutes": 30,
+      "words_attempted": 35,
+      "words_correct": 24,
+      "accuracy_percentage": 70.09645116251664,
+      "notes": "Student showed good use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST59239",
+      "goal_id": 4,
+      "session_date": "2025-10-20T13:38:04.352858"
+    },
+    {
+      "duration_minutes": 20,
+      "words_attempted": 46,
+      "words_correct": 29,
+      "accuracy_percentage": 63.560595380627596,
+      "notes": "Student showed fair use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST59239",
+      "goal_id": 4,
+      "session_date": "2025-10-27T13:38:04.352860"
+    },
+    {
+      "duration_minutes": 23,
+      "words_attempted": 38,
+      "words_correct": 30,
+      "accuracy_percentage": 80.43769803353801,
+      "notes": "Student showed good understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST61642",
+      "goal_id": 5,
+      "session_date": "2025-09-01T13:38:04.352885"
+    },
+    {
+      "duration_minutes": 20,
+      "words_attempted": 49,
+      "words_correct": 33,
+      "accuracy_percentage": 67.62168039245915,
+      "notes": "Student showed fair understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST61642",
+      "goal_id": 5,
+      "session_date": "2025-09-08T13:38:04.352890"
+    },
+    {
+      "duration_minutes": 24,
+      "words_attempted": 33,
+      "words_correct": 24,
+      "accuracy_percentage": 75.07098387922409,
+      "notes": "Student showed good understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST61642",
+      "goal_id": 5,
+      "session_date": "2025-09-15T13:38:04.352895"
+    },
+    {
+      "duration_minutes": 25,
+      "words_attempted": 30,
+      "words_correct": 22,
+      "accuracy_percentage": 73.84639465553808,
+      "notes": "Student showed good understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST61642",
+      "goal_id": 5,
+      "session_date": "2025-09-22T13:38:04.352898"
+    },
+    {
+      "duration_minutes": 30,
+      "words_attempted": 42,
+      "words_correct": 29,
+      "accuracy_percentage": 70.5104254351144,
+      "notes": "Student showed good understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST61642",
+      "goal_id": 5,
+      "session_date": "2025-09-29T13:38:04.352902"
+    },
+    {
+      "duration_minutes": 25,
+      "words_attempted": 49,
+      "words_correct": 32,
+      "accuracy_percentage": 65.37140369965898,
+      "notes": "Student showed fair understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST61642",
+      "goal_id": 5,
+      "session_date": "2025-10-06T13:38:04.352905"
+    },
+    {
+      "duration_minutes": 25,
+      "words_attempted": 34,
+      "words_correct": 29,
+      "accuracy_percentage": 86.16535131833203,
+      "notes": "Student showed good understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST61642",
+      "goal_id": 5,
+      "session_date": "2025-10-13T13:38:04.352908"
+    },
+    {
+      "duration_minutes": 23,
+      "words_attempted": 31,
+      "words_correct": 23,
+      "accuracy_percentage": 76.3263783954934,
+      "notes": "Student showed good understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST61642",
+      "goal_id": 5,
+      "session_date": "2025-10-20T13:38:04.352913"
+    },
+    {
+      "duration_minutes": 20,
+      "words_attempted": 46,
+      "words_correct": 36,
+      "accuracy_percentage": 79.9534782229702,
+      "notes": "Student showed good understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST61642",
+      "goal_id": 5,
+      "session_date": "2025-10-27T13:38:04.352917"
+    },
+    {
+      "duration_minutes": 26,
+      "words_attempted": 48,
+      "words_correct": 31,
+      "accuracy_percentage": 65.64832650362197,
+      "notes": "Student showed fair use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST61642",
+      "goal_id": 6,
+      "session_date": "2025-08-11T13:38:04.352938"
+    },
+    {
+      "duration_minutes": 24,
+      "words_attempted": 39,
+      "words_correct": 30,
+      "accuracy_percentage": 78.30430247532372,
+      "notes": "Student showed good use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST61642",
+      "goal_id": 6,
+      "session_date": "2025-08-18T13:38:04.352943"
+    },
+    {
+      "duration_minutes": 29,
+      "words_attempted": 41,
+      "words_correct": 28,
+      "accuracy_percentage": 68.48706861862281,
+      "notes": "Student showed fair use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST61642",
+      "goal_id": 6,
+      "session_date": "2025-08-25T13:38:04.352946"
+    },
+    {
+      "duration_minutes": 29,
+      "words_attempted": 30,
+      "words_correct": 19,
+      "accuracy_percentage": 64.52781731660076,
+      "notes": "Student showed fair use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST61642",
+      "goal_id": 6,
+      "session_date": "2025-09-01T13:38:04.352949"
+    },
+    {
+      "duration_minutes": 20,
+      "words_attempted": 39,
+      "words_correct": 33,
+      "accuracy_percentage": 87.15638054613405,
+      "notes": "Student showed good use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST61642",
+      "goal_id": 6,
+      "session_date": "2025-09-08T13:38:04.352952"
+    },
+    {
+      "duration_minutes": 29,
+      "words_attempted": 47,
+      "words_correct": 37,
+      "accuracy_percentage": 80.7530419096978,
+      "notes": "Student showed good use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST61642",
+      "goal_id": 6,
+      "session_date": "2025-09-15T13:38:04.352957"
+    },
+    {
+      "duration_minutes": 26,
+      "words_attempted": 33,
+      "words_correct": 21,
+      "accuracy_percentage": 64.55513026567256,
+      "notes": "Student showed fair use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST61642",
+      "goal_id": 6,
+      "session_date": "2025-09-22T13:38:04.352960"
+    },
+    {
+      "duration_minutes": 28,
+      "words_attempted": 35,
+      "words_correct": 23,
+      "accuracy_percentage": 67.31465270821234,
+      "notes": "Student showed fair use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST61642",
+      "goal_id": 6,
+      "session_date": "2025-09-29T13:38:04.352963"
+    },
+    {
+      "duration_minutes": 21,
+      "words_attempted": 37,
+      "words_correct": 29,
+      "accuracy_percentage": 80.070563308861,
+      "notes": "Student showed good use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST61642",
+      "goal_id": 6,
+      "session_date": "2025-10-06T13:38:04.352971"
+    },
+    {
+      "duration_minutes": 27,
+      "words_attempted": 42,
+      "words_correct": 33,
+      "accuracy_percentage": 79.12601693589029,
+      "notes": "Student showed good use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST61642",
+      "goal_id": 6,
+      "session_date": "2025-10-13T13:38:04.352974"
+    },
+    {
+      "duration_minutes": 24,
+      "words_attempted": 50,
+      "words_correct": 30,
+      "accuracy_percentage": 61.275258992701154,
+      "notes": "Student showed fair use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST61642",
+      "goal_id": 6,
+      "session_date": "2025-10-20T13:38:04.352977"
+    },
+    {
+      "duration_minutes": 27,
+      "words_attempted": 38,
+      "words_correct": 26,
+      "accuracy_percentage": 70.8042685541751,
+      "notes": "Student showed good use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST61642",
+      "goal_id": 6,
+      "session_date": "2025-10-27T13:38:04.352980"
+    },
+    {
+      "duration_minutes": 29,
+      "words_attempted": 30,
+      "words_correct": 22,
+      "accuracy_percentage": 75.87801984212578,
+      "notes": "Student showed good understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST62507",
+      "goal_id": 7,
+      "session_date": "2025-09-01T13:38:04.353008"
+    },
+    {
+      "duration_minutes": 27,
+      "words_attempted": 43,
+      "words_correct": 30,
+      "accuracy_percentage": 70.41011664828164,
+      "notes": "Student showed good understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST62507",
+      "goal_id": 7,
+      "session_date": "2025-09-08T13:38:04.353011"
+    },
+    {
+      "duration_minutes": 27,
+      "words_attempted": 47,
+      "words_correct": 30,
+      "accuracy_percentage": 65.09426310426078,
+      "notes": "Student showed fair understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST62507",
+      "goal_id": 7,
+      "session_date": "2025-09-15T13:38:04.353014"
+    },
+    {
+      "duration_minutes": 20,
+      "words_attempted": 34,
+      "words_correct": 20,
+      "accuracy_percentage": 61.005790242995026,
+      "notes": "Student showed fair understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST62507",
+      "goal_id": 7,
+      "session_date": "2025-09-22T13:38:04.353020"
+    },
+    {
+      "duration_minutes": 27,
+      "words_attempted": 34,
+      "words_correct": 27,
+      "accuracy_percentage": 81.60319559743634,
+      "notes": "Student showed good understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST62507",
+      "goal_id": 7,
+      "session_date": "2025-09-29T13:38:04.353024"
+    },
+    {
+      "duration_minutes": 26,
+      "words_attempted": 30,
+      "words_correct": 22,
+      "accuracy_percentage": 73.53336544790963,
+      "notes": "Student showed good understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST62507",
+      "goal_id": 7,
+      "session_date": "2025-10-06T13:38:04.353027"
+    },
+    {
+      "duration_minutes": 26,
+      "words_attempted": 39,
+      "words_correct": 27,
+      "accuracy_percentage": 69.9497413240911,
+      "notes": "Student showed fair understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST62507",
+      "goal_id": 7,
+      "session_date": "2025-10-13T13:38:04.353030"
+    },
+    {
+      "duration_minutes": 21,
+      "words_attempted": 43,
+      "words_correct": 29,
+      "accuracy_percentage": 69.75492147843512,
+      "notes": "Student showed fair understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST62507",
+      "goal_id": 7,
+      "session_date": "2025-10-20T13:38:04.353033"
+    },
+    {
+      "duration_minutes": 24,
+      "words_attempted": 44,
+      "words_correct": 31,
+      "accuracy_percentage": 70.55151714353813,
+      "notes": "Student showed good understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST62507",
+      "goal_id": 7,
+      "session_date": "2025-10-27T13:38:04.353036"
+    },
+    {
+      "duration_minutes": 21,
+      "words_attempted": 46,
+      "words_correct": 29,
+      "accuracy_percentage": 64.29656422201926,
+      "notes": "Student demonstrated fair production of target sounds. Used minimal cueing for correct placement. Practiced in structured activities and conversation.",
+      "student_id": "ST62507",
+      "goal_id": 8,
+      "session_date": "2025-08-18T13:38:04.353060"
+    },
+    {
+      "duration_minutes": 26,
+      "words_attempted": 35,
+      "words_correct": 30,
+      "accuracy_percentage": 87.92990157096366,
+      "notes": "Student demonstrated good production of target sounds. Used minimal cueing for correct placement. Practiced in structured activities and conversation.",
+      "student_id": "ST62507",
+      "goal_id": 8,
+      "session_date": "2025-08-25T13:38:04.353063"
+    },
+    {
+      "duration_minutes": 25,
+      "words_attempted": 35,
+      "words_correct": 22,
+      "accuracy_percentage": 65.70699858556345,
+      "notes": "Student demonstrated fair production of target sounds. Used minimal cueing for correct placement. Practiced in structured activities and conversation.",
+      "student_id": "ST62507",
+      "goal_id": 8,
+      "session_date": "2025-09-01T13:38:04.353065"
+    },
+    {
+      "duration_minutes": 28,
+      "words_attempted": 30,
+      "words_correct": 17,
+      "accuracy_percentage": 59.199067376347344,
+      "notes": "Student demonstrated fair production of target sounds. Used minimal cueing for correct placement. Practiced in structured activities and conversation.",
+      "student_id": "ST62507",
+      "goal_id": 8,
+      "session_date": "2025-09-08T13:38:04.353070"
+    },
+    {
+      "duration_minutes": 27,
+      "words_attempted": 36,
+      "words_correct": 28,
+      "accuracy_percentage": 79.75567704473166,
+      "notes": "Student demonstrated good production of target sounds. Used minimal cueing for correct placement. Practiced in structured activities and conversation.",
+      "student_id": "ST62507",
+      "goal_id": 8,
+      "session_date": "2025-09-15T13:38:04.353073"
+    },
+    {
+      "duration_minutes": 29,
+      "words_attempted": 46,
+      "words_correct": 37,
+      "accuracy_percentage": 80.92441659659626,
+      "notes": "Student demonstrated good production of target sounds. Used minimal cueing for correct placement. Practiced in structured activities and conversation.",
+      "student_id": "ST62507",
+      "goal_id": 8,
+      "session_date": "2025-09-22T13:38:04.353076"
+    },
+    {
+      "duration_minutes": 27,
+      "words_attempted": 32,
+      "words_correct": 25,
+      "accuracy_percentage": 79.51918227474725,
+      "notes": "Student demonstrated good production of target sounds. Used minimal cueing for correct placement. Practiced in structured activities and conversation.",
+      "student_id": "ST62507",
+      "goal_id": 8,
+      "session_date": "2025-09-29T13:38:04.353080"
+    },
+    {
+      "duration_minutes": 29,
+      "words_attempted": 40,
+      "words_correct": 29,
+      "accuracy_percentage": 73.87940288118723,
+      "notes": "Student demonstrated good production of target sounds. Used minimal cueing for correct placement. Practiced in structured activities and conversation.",
+      "student_id": "ST62507",
+      "goal_id": 8,
+      "session_date": "2025-10-06T13:38:04.353083"
+    },
+    {
+      "duration_minutes": 29,
+      "words_attempted": 32,
+      "words_correct": 25,
+      "accuracy_percentage": 78.19478363731237,
+      "notes": "Student demonstrated good production of target sounds. Used minimal cueing for correct placement. Practiced in structured activities and conversation.",
+      "student_id": "ST62507",
+      "goal_id": 8,
+      "session_date": "2025-10-13T13:38:04.353086"
+    },
+    {
+      "duration_minutes": 26,
+      "words_attempted": 37,
+      "words_correct": 24,
+      "accuracy_percentage": 66.84454362175362,
+      "notes": "Student demonstrated fair production of target sounds. Used minimal cueing for correct placement. Practiced in structured activities and conversation.",
+      "student_id": "ST62507",
+      "goal_id": 8,
+      "session_date": "2025-10-20T13:38:04.353089"
+    },
+    {
+      "duration_minutes": 24,
+      "words_attempted": 30,
+      "words_correct": 19,
+      "accuracy_percentage": 66.47660678878442,
+      "notes": "Student demonstrated fair production of target sounds. Used minimal cueing for correct placement. Practiced in structured activities and conversation.",
+      "student_id": "ST62507",
+      "goal_id": 8,
+      "session_date": "2025-10-27T13:38:04.353093"
+    },
+    {
+      "duration_minutes": 22,
+      "words_attempted": 44,
+      "words_correct": 36,
+      "accuracy_percentage": 83.73815276989404,
+      "notes": "Student showed good use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST62507",
+      "goal_id": 9,
+      "session_date": "2025-09-01T13:38:04.353112"
+    },
+    {
+      "duration_minutes": 30,
+      "words_attempted": 42,
+      "words_correct": 31,
+      "accuracy_percentage": 74.47407372450331,
+      "notes": "Student showed good use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST62507",
+      "goal_id": 9,
+      "session_date": "2025-09-08T13:38:04.353115"
+    },
+    {
+      "duration_minutes": 30,
+      "words_attempted": 47,
+      "words_correct": 29,
+      "accuracy_percentage": 63.51168162106335,
+      "notes": "Student showed fair use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST62507",
+      "goal_id": 9,
+      "session_date": "2025-09-15T13:38:04.353119"
+    },
+    {
+      "duration_minutes": 25,
+      "words_attempted": 49,
+      "words_correct": 33,
+      "accuracy_percentage": 67.52343097176788,
+      "notes": "Student showed fair use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST62507",
+      "goal_id": 9,
+      "session_date": "2025-09-22T13:38:04.353122"
+    },
+    {
+      "duration_minutes": 30,
+      "words_attempted": 31,
+      "words_correct": 21,
+      "accuracy_percentage": 70.03797154344646,
+      "notes": "Student showed good use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST62507",
+      "goal_id": 9,
+      "session_date": "2025-09-29T13:38:04.353125"
+    },
+    {
+      "duration_minutes": 27,
+      "words_attempted": 44,
+      "words_correct": 32,
+      "accuracy_percentage": 74.84969421932367,
+      "notes": "Student showed good use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST62507",
+      "goal_id": 9,
+      "session_date": "2025-10-06T13:38:04.353128"
+    },
+    {
+      "duration_minutes": 21,
+      "words_attempted": 50,
+      "words_correct": 45,
+      "accuracy_percentage": 90.16631954284261,
+      "notes": "Student showed excellent use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST62507",
+      "goal_id": 9,
+      "session_date": "2025-10-13T13:38:04.353131"
+    },
+    {
+      "duration_minutes": 24,
+      "words_attempted": 31,
+      "words_correct": 20,
+      "accuracy_percentage": 67.59487010805361,
+      "notes": "Student showed fair use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST62507",
+      "goal_id": 9,
+      "session_date": "2025-10-20T13:38:04.353134"
+    },
+    {
+      "duration_minutes": 23,
+      "words_attempted": 30,
+      "words_correct": 19,
+      "accuracy_percentage": 66.33100361753502,
+      "notes": "Student showed fair use of fluency techniques. Demonstrated strategies in structured tasks. Continued practice needed in spontaneous speech.",
+      "student_id": "ST62507",
+      "goal_id": 9,
+      "session_date": "2025-10-27T13:38:04.353137"
+    },
+    {
+      "duration_minutes": 29,
+      "words_attempted": 33,
+      "words_correct": 20,
+      "accuracy_percentage": 63.18941755958101,
+      "notes": "Student showed fair understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST70453",
+      "goal_id": 10,
+      "session_date": "2025-08-11T13:38:04.353161"
+    },
+    {
+      "duration_minutes": 20,
+      "words_attempted": 32,
+      "words_correct": 19,
+      "accuracy_percentage": 62.024725587428506,
+      "notes": "Student showed fair understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST70453",
+      "goal_id": 10,
+      "session_date": "2025-08-18T13:38:04.353164"
+    },
+    {
+      "duration_minutes": 28,
+      "words_attempted": 49,
+      "words_correct": 32,
+      "accuracy_percentage": 66.16694873333127,
+      "notes": "Student showed fair understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST70453",
+      "goal_id": 10,
+      "session_date": "2025-08-25T13:38:04.353168"
+    },
+    {
+      "duration_minutes": 27,
+      "words_attempted": 34,
+      "words_correct": 17,
+      "accuracy_percentage": 51.01124506922966,
+      "notes": "Student showed fair understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST70453",
+      "goal_id": 10,
+      "session_date": "2025-09-01T13:38:04.353172"
+    },
+    {
+      "duration_minutes": 30,
+      "words_attempted": 38,
+      "words_correct": 20,
+      "accuracy_percentage": 54.267651876367786,
+      "notes": "Student showed fair understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST70453",
+      "goal_id": 10,
+      "session_date": "2025-09-08T13:38:04.353175"
+    },
+    {
+      "duration_minutes": 30,
+      "words_attempted": 35,
+      "words_correct": 22,
+      "accuracy_percentage": 63.67424538466122,
+      "notes": "Student showed fair understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST70453",
+      "goal_id": 10,
+      "session_date": "2025-09-15T13:38:04.353179"
+    },
+    {
+      "duration_minutes": 29,
+      "words_attempted": 50,
+      "words_correct": 33,
+      "accuracy_percentage": 67.01778456386086,
+      "notes": "Student showed fair understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST70453",
+      "goal_id": 10,
+      "session_date": "2025-09-22T13:38:04.353184"
+    },
+    {
+      "duration_minutes": 22,
+      "words_attempted": 41,
+      "words_correct": 33,
+      "accuracy_percentage": 81.99447916977883,
+      "notes": "Student showed good understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST70453",
+      "goal_id": 10,
+      "session_date": "2025-09-29T13:38:04.353188"
+    },
+    {
+      "duration_minutes": 29,
+      "words_attempted": 40,
+      "words_correct": 26,
+      "accuracy_percentage": 65.07659276073092,
+      "notes": "Student showed fair understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST70453",
+      "goal_id": 10,
+      "session_date": "2025-10-06T13:38:04.353191"
+    },
+    {
+      "duration_minutes": 29,
+      "words_attempted": 45,
+      "words_correct": 36,
+      "accuracy_percentage": 80.37471283972924,
+      "notes": "Student showed good understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST70453",
+      "goal_id": 10,
+      "session_date": "2025-10-13T13:38:04.353194"
+    },
+    {
+      "duration_minutes": 29,
+      "words_attempted": 41,
+      "words_correct": 32,
+      "accuracy_percentage": 78.13112970780874,
+      "notes": "Student showed good understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST70453",
+      "goal_id": 10,
+      "session_date": "2025-10-20T13:38:04.353198"
+    },
+    {
+      "duration_minutes": 23,
+      "words_attempted": 36,
+      "words_correct": 24,
+      "accuracy_percentage": 67.38341689684756,
+      "notes": "Student showed fair understanding of target concepts. Completed structured activities with varying support. Will continue to work on generalization.",
+      "student_id": "ST70453",
+      "goal_id": 10,
+      "session_date": "2025-10-27T13:38:04.353201"
+    },
+    {
+      "duration_minutes": 27,
+      "words_attempted": 48,
+      "words_correct": 38,
+      "accuracy_percentage": 80.96089163102354,
+      "notes": "Student demonstrated good production of target sounds. Used minimal cueing for correct placement. Practiced in structured activities and conversation.",
+      "student_id": "ST70453",
+      "goal_id": 11,
+      "session_date": "2025-08-25T13:38:04.353225"
+    },
+    {
+      "duration_minutes": 26,
+      "words_attempted": 35,
+      "words_correct": 30,
+      "accuracy_percentage": 88.35436897412814,
+      "notes": "Student demonstrated good production of target sounds. Used minimal cueing for correct placement. Practiced in structured activities and conversation.",
+      "student_id": "ST70453",
+      "goal_id": 11,
+      "session_date": "2025-09-01T13:38:04.353228"
+    },
+    {
+      "duration_minutes": 24,
+      "words_attempted": 41,
+      "words_correct": 24,
+      "accuracy_percentage": 58.89004585033762,
+      "notes": "Student demonstrated fair production of target sounds. Used minimal cueing for correct placement. Practiced in structured activities and conversation.",
+      "student_id": "ST70453",
+      "goal_id": 11,
+      "session_date": "2025-09-08T13:38:04.353233"
+    },
+    {
+      "duration_minutes": 28,
+      "words_attempted": 44,
+      "words_correct": 39,
+      "accuracy_percentage": 90.18982207422034,
+      "notes": "Student demonstrated excellent production of target sounds. Used minimal cueing for correct placement. Practiced in structured activities and conversation.",
+      "student_id": "ST70453",
+      "goal_id": 11,
+      "session_date": "2025-09-15T13:38:04.353236"
+    },
+    {
+      "duration_minutes": 25,
+      "words_attempted": 32,
+      "words_correct": 22,
+      "accuracy_percentage": 68.75657531650245,
+      "notes": "Student demonstrated fair production of target sounds. Used minimal cueing for correct placement. Practiced in structured activities and conversation.",
+      "student_id": "ST70453",
+      "goal_id": 11,
+      "session_date": "2025-09-22T13:38:04.353240"
+    },
+    {
+      "duration_minutes": 22,
+      "words_attempted": 39,
+      "words_correct": 31,
+      "accuracy_percentage": 81.1072350462433,
+      "notes": "Student demonstrated good production of target sounds. Used minimal cueing for correct placement. Practiced in structured activities and conversation.",
+      "student_id": "ST70453",
+      "goal_id": 11,
+      "session_date": "2025-09-29T13:38:04.353243"
+    },
+    {
+      "duration_minutes": 27,
+      "words_attempted": 38,
+      "words_correct": 28,
+      "accuracy_percentage": 74.55241103648352,
+      "notes": "Student demonstrated good production of target sounds. Used minimal cueing for correct placement. Practiced in structured activities and conversation.",
+      "student_id": "ST70453",
+      "goal_id": 11,
+      "session_date": "2025-10-06T13:38:04.353246"
+    },
+    {
+      "duration_minutes": 21,
+      "words_attempted": 49,
+      "words_correct": 30,
+      "accuracy_percentage": 62.24045736222704,
+      "notes": "Student demonstrated fair production of target sounds. Used minimal cueing for correct placement. Practiced in structured activities and conversation.",
+      "student_id": "ST70453",
+      "goal_id": 11,
+      "session_date": "2025-10-13T13:38:04.353249"
+    },
+    {
+      "duration_minutes": 25,
+      "words_attempted": 48,
+      "words_correct": 30,
+      "accuracy_percentage": 64.31571490998358,
+      "notes": "Student demonstrated fair production of target sounds. Used minimal cueing for correct placement. Practiced in structured activities and conversation.",
+      "student_id": "ST70453",
+      "goal_id": 11,
+      "session_date": "2025-10-20T13:38:04.353252"
+    },
+    {
+      "duration_minutes": 30,
+      "words_attempted": 44,
+      "words_correct": 37,
+      "accuracy_percentage": 85.07246928862023,
+      "notes": "Student demonstrated good production of target sounds. Used minimal cueing for correct placement. Practiced in structured activities and conversation.",
+      "student_id": "ST70453",
+      "goal_id": 11,
+      "session_date": "2025-10-27T13:38:04.353256"
+    }
+  ],
+  "progress": [],
+  "activities": [
+    {
+      "activity_type": "language-activity",
+      "difficulty_level": 1,
+      "content": "[\"The cat ___ on the mat. (is/are)\", \"Yesterday, I ___ to the store. (go/went)\", \"There ___ three books on the table. (is/are)\", \"___ did you go to the park? (Why/What/Where)\", \"Put the pencil ___ the box. (in/on/under)\"]",
+      "goal_id": 1
+    },
+    {
+      "activity_type": "language-activity",
+      "difficulty_level": 3,
+      "content": "[\"The cat ___ on the mat. (is/are)\", \"Yesterday, I ___ to the store. (go/went)\", \"There ___ three books on the table. (is/are)\", \"___ did you go to the park? (Why/What/Where)\", \"Put the pencil ___ the box. (in/on/under)\"]",
+      "goal_id": 1
+    },
+    {
+      "activity_type": "language-activity",
+      "difficulty_level": 2,
+      "content": "[\"The cat ___ on the mat. (is/are)\", \"Yesterday, I ___ to the store. (go/went)\", \"There ___ three books on the table. (is/are)\", \"___ did you go to the park? (Why/What/Where)\", \"Put the pencil ___ the box. (in/on/under)\"]",
+      "goal_id": 1
+    },
+    {
+      "activity_type": "language-activity",
+      "difficulty_level": 3,
+      "content": "[\"The cat ___ on the mat. (is/are)\", \"Yesterday, I ___ to the store. (go/went)\", \"There ___ three books on the table. (is/are)\", \"___ did you go to the park? (Why/What/Where)\", \"Put the pencil ___ the box. (in/on/under)\"]",
+      "goal_id": 1
+    },
+    {
+      "activity_type": "sentence-practice",
+      "difficulty_level": 3,
+      "content": "[\"I like to play outside.\", \"The weather is nice today.\", \"My favorite color is blue.\", \"Can you tell me about your day?\", \"Let's go to the park.\"]",
+      "goal_id": 2
+    },
+    {
+      "activity_type": "sentence-practice",
+      "difficulty_level": 3,
+      "content": "[\"I like to play outside.\", \"The weather is nice today.\", \"My favorite color is blue.\", \"Can you tell me about your day?\", \"Let's go to the park.\"]",
+      "goal_id": 2
+    },
+    {
+      "activity_type": "sentence-practice",
+      "difficulty_level": 3,
+      "content": "[\"I like to play outside.\", \"The weather is nice today.\", \"My favorite color is blue.\", \"Can you tell me about your day?\", \"Let's go to the park.\"]",
+      "goal_id": 2
+    },
+    {
+      "activity_type": "sentence-practice",
+      "difficulty_level": 3,
+      "content": "[\"I like to play outside.\", \"The weather is nice today.\", \"My favorite color is blue.\", \"Can you tell me about your day?\", \"Let's go to the park.\"]",
+      "goal_id": 2
+    },
+    {
+      "activity_type": "language-activity",
+      "difficulty_level": 2,
+      "content": "[\"The cat ___ on the mat. (is/are)\", \"Yesterday, I ___ to the store. (go/went)\", \"There ___ three books on the table. (is/are)\", \"___ did you go to the park? (Why/What/Where)\", \"Put the pencil ___ the box. (in/on/under)\"]",
+      "goal_id": 3
+    },
+    {
+      "activity_type": "language-activity",
+      "difficulty_level": 1,
+      "content": "[\"The cat ___ on the mat. (is/are)\", \"Yesterday, I ___ to the store. (go/went)\", \"There ___ three books on the table. (is/are)\", \"___ did you go to the park? (Why/What/Where)\", \"Put the pencil ___ the box. (in/on/under)\"]",
+      "goal_id": 3
+    },
+    {
+      "activity_type": "language-activity",
+      "difficulty_level": 1,
+      "content": "[\"The cat ___ on the mat. (is/are)\", \"Yesterday, I ___ to the store. (go/went)\", \"There ___ three books on the table. (is/are)\", \"___ did you go to the park? (Why/What/Where)\", \"Put the pencil ___ the box. (in/on/under)\"]",
+      "goal_id": 3
+    },
+    {
+      "activity_type": "language-activity",
+      "difficulty_level": 1,
+      "content": "[\"The cat ___ on the mat. (is/are)\", \"Yesterday, I ___ to the store. (go/went)\", \"There ___ three books on the table. (is/are)\", \"___ did you go to the park? (Why/What/Where)\", \"Put the pencil ___ the box. (in/on/under)\"]",
+      "goal_id": 3
+    },
+    {
+      "activity_type": "language-activity",
+      "difficulty_level": 1,
+      "content": "[\"The cat ___ on the mat. (is/are)\", \"Yesterday, I ___ to the store. (go/went)\", \"There ___ three books on the table. (is/are)\", \"___ did you go to the park? (Why/What/Where)\", \"Put the pencil ___ the box. (in/on/under)\"]",
+      "goal_id": 3
+    },
+    {
+      "activity_type": "sentence-practice",
+      "difficulty_level": 2,
+      "content": "[\"I like to play outside.\", \"The weather is nice today.\", \"My favorite color is blue.\", \"Can you tell me about your day?\", \"Let's go to the park.\"]",
+      "goal_id": 4
+    },
+    {
+      "activity_type": "sentence-practice",
+      "difficulty_level": 2,
+      "content": "[\"I like to play outside.\", \"The weather is nice today.\", \"My favorite color is blue.\", \"Can you tell me about your day?\", \"Let's go to the park.\"]",
+      "goal_id": 4
+    },
+    {
+      "activity_type": "sentence-practice",
+      "difficulty_level": 1,
+      "content": "[\"I like to play outside.\", \"The weather is nice today.\", \"My favorite color is blue.\", \"Can you tell me about your day?\", \"Let's go to the park.\"]",
+      "goal_id": 4
+    },
+    {
+      "activity_type": "sentence-practice",
+      "difficulty_level": 2,
+      "content": "[\"I like to play outside.\", \"The weather is nice today.\", \"My favorite color is blue.\", \"Can you tell me about your day?\", \"Let's go to the park.\"]",
+      "goal_id": 4
+    },
+    {
+      "activity_type": "language-activity",
+      "difficulty_level": 1,
+      "content": "[\"The cat ___ on the mat. (is/are)\", \"Yesterday, I ___ to the store. (go/went)\", \"There ___ three books on the table. (is/are)\", \"___ did you go to the park? (Why/What/Where)\", \"Put the pencil ___ the box. (in/on/under)\"]",
+      "goal_id": 5
+    },
+    {
+      "activity_type": "language-activity",
+      "difficulty_level": 1,
+      "content": "[\"The cat ___ on the mat. (is/are)\", \"Yesterday, I ___ to the store. (go/went)\", \"There ___ three books on the table. (is/are)\", \"___ did you go to the park? (Why/What/Where)\", \"Put the pencil ___ the box. (in/on/under)\"]",
+      "goal_id": 5
+    },
+    {
+      "activity_type": "language-activity",
+      "difficulty_level": 1,
+      "content": "[\"The cat ___ on the mat. (is/are)\", \"Yesterday, I ___ to the store. (go/went)\", \"There ___ three books on the table. (is/are)\", \"___ did you go to the park? (Why/What/Where)\", \"Put the pencil ___ the box. (in/on/under)\"]",
+      "goal_id": 5
+    },
+    {
+      "activity_type": "language-activity",
+      "difficulty_level": 2,
+      "content": "[\"The cat ___ on the mat. (is/are)\", \"Yesterday, I ___ to the store. (go/went)\", \"There ___ three books on the table. (is/are)\", \"___ did you go to the park? (Why/What/Where)\", \"Put the pencil ___ the box. (in/on/under)\"]",
+      "goal_id": 5
+    },
+    {
+      "activity_type": "language-activity",
+      "difficulty_level": 2,
+      "content": "[\"The cat ___ on the mat. (is/are)\", \"Yesterday, I ___ to the store. (go/went)\", \"There ___ three books on the table. (is/are)\", \"___ did you go to the park? (Why/What/Where)\", \"Put the pencil ___ the box. (in/on/under)\"]",
+      "goal_id": 5
+    },
+    {
+      "activity_type": "sentence-practice",
+      "difficulty_level": 3,
+      "content": "[\"I like to play outside.\", \"The weather is nice today.\", \"My favorite color is blue.\", \"Can you tell me about your day?\", \"Let's go to the park.\"]",
+      "goal_id": 6
+    },
+    {
+      "activity_type": "sentence-practice",
+      "difficulty_level": 1,
+      "content": "[\"I like to play outside.\", \"The weather is nice today.\", \"My favorite color is blue.\", \"Can you tell me about your day?\", \"Let's go to the park.\"]",
+      "goal_id": 6
+    },
+    {
+      "activity_type": "sentence-practice",
+      "difficulty_level": 2,
+      "content": "[\"I like to play outside.\", \"The weather is nice today.\", \"My favorite color is blue.\", \"Can you tell me about your day?\", \"Let's go to the park.\"]",
+      "goal_id": 6
+    },
+    {
+      "activity_type": "sentence-practice",
+      "difficulty_level": 3,
+      "content": "[\"I like to play outside.\", \"The weather is nice today.\", \"My favorite color is blue.\", \"Can you tell me about your day?\", \"Let's go to the park.\"]",
+      "goal_id": 6
+    },
+    {
+      "activity_type": "sentence-practice",
+      "difficulty_level": 2,
+      "content": "[\"I like to play outside.\", \"The weather is nice today.\", \"My favorite color is blue.\", \"Can you tell me about your day?\", \"Let's go to the park.\"]",
+      "goal_id": 6
+    },
+    {
+      "activity_type": "language-activity",
+      "difficulty_level": 3,
+      "content": "[\"The cat ___ on the mat. (is/are)\", \"Yesterday, I ___ to the store. (go/went)\", \"There ___ three books on the table. (is/are)\", \"___ did you go to the park? (Why/What/Where)\", \"Put the pencil ___ the box. (in/on/under)\"]",
+      "goal_id": 7
+    },
+    {
+      "activity_type": "language-activity",
+      "difficulty_level": 2,
+      "content": "[\"The cat ___ on the mat. (is/are)\", \"Yesterday, I ___ to the store. (go/went)\", \"There ___ three books on the table. (is/are)\", \"___ did you go to the park? (Why/What/Where)\", \"Put the pencil ___ the box. (in/on/under)\"]",
+      "goal_id": 7
+    },
+    {
+      "activity_type": "language-activity",
+      "difficulty_level": 1,
+      "content": "[\"The cat ___ on the mat. (is/are)\", \"Yesterday, I ___ to the store. (go/went)\", \"There ___ three books on the table. (is/are)\", \"___ did you go to the park? (Why/What/Where)\", \"Put the pencil ___ the box. (in/on/under)\"]",
+      "goal_id": 7
+    },
+    {
+      "activity_type": "language-activity",
+      "difficulty_level": 2,
+      "content": "[\"The cat ___ on the mat. (is/are)\", \"Yesterday, I ___ to the store. (go/went)\", \"There ___ three books on the table. (is/are)\", \"___ did you go to the park? (Why/What/Where)\", \"Put the pencil ___ the box. (in/on/under)\"]",
+      "goal_id": 7
+    },
+    {
+      "activity_type": "language-activity",
+      "difficulty_level": 3,
+      "content": "[\"The cat ___ on the mat. (is/are)\", \"Yesterday, I ___ to the store. (go/went)\", \"There ___ three books on the table. (is/are)\", \"___ did you go to the park? (Why/What/Where)\", \"Put the pencil ___ the box. (in/on/under)\"]",
+      "goal_id": 7
+    },
+    {
+      "activity_type": "word-practice",
+      "difficulty_level": 2,
+      "content": "[\"light\", \"blue\", \"fall\", \"yellow\", \"ball\"]",
+      "goal_id": 8
+    },
+    {
+      "activity_type": "word-practice",
+      "difficulty_level": 2,
+      "content": "[\"sun\", \"fast\", \"miss\", \"sister\", \"bus\"]",
+      "goal_id": 8
+    },
+    {
+      "activity_type": "word-practice",
+      "difficulty_level": 2,
+      "content": "[\"sun\", \"fast\", \"miss\", \"sister\", \"bus\"]",
+      "goal_id": 8
+    },
+    {
+      "activity_type": "sentence-practice",
+      "difficulty_level": 2,
+      "content": "[\"I like to play outside.\", \"The weather is nice today.\", \"My favorite color is blue.\", \"Can you tell me about your day?\", \"Let's go to the park.\"]",
+      "goal_id": 9
+    },
+    {
+      "activity_type": "sentence-practice",
+      "difficulty_level": 2,
+      "content": "[\"I like to play outside.\", \"The weather is nice today.\", \"My favorite color is blue.\", \"Can you tell me about your day?\", \"Let's go to the park.\"]",
+      "goal_id": 9
+    },
+    {
+      "activity_type": "sentence-practice",
+      "difficulty_level": 1,
+      "content": "[\"I like to play outside.\", \"The weather is nice today.\", \"My favorite color is blue.\", \"Can you tell me about your day?\", \"Let's go to the park.\"]",
+      "goal_id": 9
+    },
+    {
+      "activity_type": "sentence-practice",
+      "difficulty_level": 1,
+      "content": "[\"I like to play outside.\", \"The weather is nice today.\", \"My favorite color is blue.\", \"Can you tell me about your day?\", \"Let's go to the park.\"]",
+      "goal_id": 9
+    },
+    {
+      "activity_type": "sentence-practice",
+      "difficulty_level": 1,
+      "content": "[\"I like to play outside.\", \"The weather is nice today.\", \"My favorite color is blue.\", \"Can you tell me about your day?\", \"Let's go to the park.\"]",
+      "goal_id": 9
+    },
+    {
+      "activity_type": "language-activity",
+      "difficulty_level": 1,
+      "content": "[\"The cat ___ on the mat. (is/are)\", \"Yesterday, I ___ to the store. (go/went)\", \"There ___ three books on the table. (is/are)\", \"___ did you go to the park? (Why/What/Where)\", \"Put the pencil ___ the box. (in/on/under)\"]",
+      "goal_id": 10
+    },
+    {
+      "activity_type": "language-activity",
+      "difficulty_level": 2,
+      "content": "[\"The cat ___ on the mat. (is/are)\", \"Yesterday, I ___ to the store. (go/went)\", \"There ___ three books on the table. (is/are)\", \"___ did you go to the park? (Why/What/Where)\", \"Put the pencil ___ the box. (in/on/under)\"]",
+      "goal_id": 10
+    },
+    {
+      "activity_type": "language-activity",
+      "difficulty_level": 3,
+      "content": "[\"The cat ___ on the mat. (is/are)\", \"Yesterday, I ___ to the store. (go/went)\", \"There ___ three books on the table. (is/are)\", \"___ did you go to the park? (Why/What/Where)\", \"Put the pencil ___ the box. (in/on/under)\"]",
+      "goal_id": 10
+    },
+    {
+      "activity_type": "language-activity",
+      "difficulty_level": 2,
+      "content": "[\"The cat ___ on the mat. (is/are)\", \"Yesterday, I ___ to the store. (go/went)\", \"There ___ three books on the table. (is/are)\", \"___ did you go to the park? (Why/What/Where)\", \"Put the pencil ___ the box. (in/on/under)\"]",
+      "goal_id": 10
+    },
+    {
+      "activity_type": "word-practice",
+      "difficulty_level": 2,
+      "content": "[\"think\", \"math\", \"path\", \"three\", \"bath\"]",
+      "goal_id": 11
+    },
+    {
+      "activity_type": "word-practice",
+      "difficulty_level": 3,
+      "content": "[\"think\", \"math\", \"path\", \"three\", \"bath\"]",
+      "goal_id": 11
+    },
+    {
+      "activity_type": "word-practice",
+      "difficulty_level": 1,
+      "content": "[\"think\", \"math\", \"path\", \"three\", \"bath\"]",
+      "goal_id": 11
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+# Core dependencies
+pyaudio>=0.2.14
+numpy>=1.24.0
+scipy>=1.10.0
+torch>=2.0.0
+torchaudio>=2.0.0
+transformers>=4.30.0
+soundfile>=0.12.1
+
+# Database and security
+cryptography>=41.0.0
+python-dotenv>=1.0.0
+
+# Data visualization
+plotly>=5.15.0
+dash>=2.10.0
+pandas>=2.0.0
+
+# PDF report generation
+reportlab>=4.0.0
+
+# Web interface
+flask>=2.3.0
+flask-login>=0.6.0
+flask-wtf>=1.1.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+sqlalchemy>=2.0.0
